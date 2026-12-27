@@ -1,6 +1,10 @@
+import Navbar from "#components/Navbar.jsx";
+
 const App = () => {
     return (
-        <h1 className="text-3xl font-bold underline">App</h1>
+      <main className="App">
+          <Navbar />
+      </main>
     )
 }
 export default App
