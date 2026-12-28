@@ -3,9 +3,11 @@ import gsap from "gsap"
 import {dockApps} from "#constants/index.js";
 import {Tooltip} from "react-tooltip";
 import {useGSAP} from "@gsap/react";
+import useWindowStore from "#store/window.js";
 
 const Dock = () => {
     const dockRef = useRef(null)
+    const {openWindow, closeWindow, focusWindow, windows} = useWindowStore();
 
     useGSAP(() => {
         const dock = dockRef.current
@@ -61,7 +63,18 @@ const Dock = () => {
 
 
     const toggleApp = (app) => {
-        // todo open window logic
+       
+        if (!app.canOpen) return
+
+        const window = windows[app.id]
+
+        if (window.isOpen) {
+            closeWindow(app.id)
+        } else {
+            openWindow(app.id)
+        }
+
+        console.log(windows)
     }
     return (
         <section id="dock">
@@ -76,7 +89,7 @@ const Dock = () => {
                             data-tooltip-content={name}
                             data-tooltip-delay-show={150}
                             disabled={!canOpen}
-                            onClick={() => toggleApp({id, icon})}
+                            onClick={() => toggleApp({id, icon, canOpen})}
                         >
                             <img
                                 src={`/images/${icon}`}
