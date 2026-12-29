@@ -102,27 +102,27 @@ const blogPosts = [
 const techStack = [
     {
         category: "Frontend",
-        items: ["React.js", "Next.js", "TypeScript"],
-    },
-    {
-        category: "Mobile",
-        items: ["React Native", "Expo"],
+        items: ["React.js", "HTML5"],
     },
     {
         category: "Styling",
-        items: ["Tailwind CSS", "Sass", "CSS"],
+        items: ["Tailwind CSS", "CSS"],
     },
     {
         category: "Backend",
-        items: ["Node.js", "Express", "NestJS", "Hono"],
+        items: ["Node.js", "Express", "Php-Laravel"],
     },
     {
         category: "Database",
-        items: ["MongoDB", "PostgreSQL"],
+        items: ["MongoDB", "MySql"],
+    },
+    {
+        category: "Languages",
+        items: ["TypeScript", "JavaScript", "Python"],
     },
     {
         category: "Dev Tools",
-        items: ["Git", "GitHub", "Docker"],
+        items: ["Git", "GitHub", "ElectronJs"],
     },
 ];
 
@@ -493,14 +493,14 @@ export const locations = {
 const INITIAL_Z_INDEX = 1000;
 
 const WINDOW_CONFIG = {
-    finder: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    contact: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    resume: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    safari: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    photos: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    terminal: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    txtfile: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    imgfile: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
+    finder: {isOpen: false, zIndex: INITIAL_Z_INDEX, data: null},
+    contact: {isOpen: false, zIndex: INITIAL_Z_INDEX, data: null},
+    resume: {isOpen: false, zIndex: INITIAL_Z_INDEX, data: null},
+    safari: {isOpen: false, zIndex: INITIAL_Z_INDEX, data: null},
+    photos: {isOpen: false, zIndex: INITIAL_Z_INDEX, data: null},
+    terminal: {isOpen: false, zIndex: INITIAL_Z_INDEX, data: null},
+    txtfile: {isOpen: false, zIndex: INITIAL_Z_INDEX, data: null},
+    imgfile: {isOpen: false, zIndex: INITIAL_Z_INDEX, data: null},
 };
 
-export { INITIAL_Z_INDEX, WINDOW_CONFIG };
+export {INITIAL_Z_INDEX, WINDOW_CONFIG};
