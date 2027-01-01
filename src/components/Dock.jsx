@@ -63,7 +63,7 @@ const Dock = () => {
 
 
     const toggleApp = (app) => {
-       
+
         if (!app.canOpen) return
 
         const window = windows[app.id]
@@ -73,8 +73,7 @@ const Dock = () => {
         } else {
             openWindow(app.id)
         }
-
-        console.log(windows)
+        
     }
     return (
         <section id="dock">
