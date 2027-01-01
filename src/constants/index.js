@@ -148,44 +148,46 @@ const photosLinks = [
         icon: "/icons/gicon1.svg",
         title: "Library",
     },
-    {
-        id: 2,
-        icon: "/icons/gicon2.svg",
-        title: "Memories",
-    },
-    {
-        id: 3,
-        icon: "/icons/file.svg",
-        title: "Places",
-    },
-    {
-        id: 4,
-        icon: "/icons/gicon4.svg",
-        title: "People",
-    },
-    {
-        id: 5,
-        icon: "/icons/gicon5.svg",
-        title: "Favorites",
-    },
+
+    // to be done later
+    // {
+    //     id: 2,
+    //     icon: "/icons/gicon2.svg",
+    //     title: "Memories",
+    // },
+    // {
+    //     id: 3,
+    //     icon: "/icons/file.svg",
+    //     title: "Places",
+    // },
+    // {
+    //     id: 4,
+    //     icon: "/icons/gicon4.svg",
+    //     title: "People",
+    // },
+    // {
+    //     id: 5,
+    //     icon: "/icons/gicon5.svg",
+    //     title: "Favorites",
+    // },
 ];
 
 const gallery = [
     {
         id: 1,
-        img: "/images/gal1.png",
+        img: "/images/me.png",
     },
     {
         id: 2,
-        img: "/images/gal2.png",
+        img: "/images/casual_me.png",
     },
     {
         id: 3,
-        img: "/images/gal3.png",
+        img: "/images/instagram.png",
     },
     {
         id: 4,
-        img: "/images/gal4.png",
+        img: "/images/github.png",
     },
 ];
 
@@ -215,7 +217,7 @@ const WORK_LOCATION = {
             icon: "/images/folder.png",
             kind: "folder",
             position: "top-10 left-5", // icon position inside Finder
-            windowPosition: "top-[5vh] left-5", // optional: Finder window position
+            windowPosition: "top-[15vh] right-20", // optional: Finder window position
             children: [
                 {
                     id: 1011,
@@ -246,7 +248,7 @@ const WORK_LOCATION = {
             icon: "/images/folder.png",
             kind: "folder",
             position: "top-10 right-5", // icon position inside Finder
-            windowPosition: "top-[5vh] left-5", // optional: Finder window position
+            windowPosition: "top-[30vh] right-20", // optional: Finder window position
             children: [
                 {
                     id: 1021,
