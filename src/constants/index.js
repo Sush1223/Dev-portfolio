@@ -265,7 +265,7 @@ const WORK_LOCATION = {
                     icon: "/images/safari.png",
                     kind: "file",
                     fileType: "url",
-                    href: "https://sp-ai-powered-resume-analyzer-8sc6c.puter.site/",
+                    href: "https://sush-dev-mac-os-portfolio.netlify.app/",
                     position: "top-10 left-5",
                 },
             ],
